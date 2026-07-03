@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi:ital@0;1&family=Mukta:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply overflow-x-hidden bg-cream font-sans text-ink antialiased;
+  }
+  section {
+    @apply scroll-mt-20;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-5;
+  }
+  .btn {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-2xl px-6 py-3 text-[15px] font-bold transition-all duration-200 active:scale-[0.97];
+  }
+  .btn-primary {
+    @apply bg-gradient-to-r from-saffron to-saffron-light text-white shadow-lg shadow-saffron/40 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-saffron/40;
+  }
+  .btn-outline {
+    @apply border-[1.5px] border-maroon/25 bg-white text-maroon hover:border-maroon/50;
+  }
+  .btn-wa {
+    @apply bg-[#1FA855] text-white shadow-lg shadow-[#1FA855]/40 hover:-translate-y-0.5;
+  }
+  /* Royal scallop border inspired by a traditional toran */
+  .toran {
+    height: 14px;
+    background: radial-gradient(
+      circle at 10px -6px,
+      transparent 12px,
+      #e2b04a 13px,
+      #e2b04a 15px,
+      transparent 16px
+    );
+    background-size: 22px 14px;
+    background-repeat: repeat-x;
+    opacity: 0.9;
+  }
+}
+
+@layer utilities {
+  .text-grad {
+    @apply bg-gradient-to-r from-saffron to-gold bg-clip-text text-transparent;
+  }
+}
